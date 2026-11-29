@@ -24,9 +24,9 @@
 
 我把上下文工程、工具调用和成本优化做进了应用的实际功能，并持续随版本维护。这些是已经进入产品、被用户下载使用的能力。
 
-- 长对话上下文压缩与滚动摘要
-- MCP 与本地工具调用，以及多模型供应商的协议适配
-- 提示词缓存与请求上下文优化，减少重复上下文带来的开销
+- **动态 Prompt 与上下文装配**：根据任务、会话状态和模型能力动态构造请求内容，减少冗余上下文，显著降低输入 Token 消耗。
+- **工具按需加载与调用**：结合当前会话筛选 MCP 与本地工具，按需装配工具定义，避免无关 Schema 常驻请求，进一步压低 Token 开销。
+- **多模型缓存命中优化**：研究不同模型供应商的 Prompt Cache 规则、请求字段与字段顺序，优化稳定前缀和会话标识，提升缓存复用率，减少重复输入 Token 与成本。
 - [查看 Releases](https://github.com/Lin-chpin/rikkahub-Jude/releases)
 
 ### [Agent Evaluation Framework](https://github.com/Lin-chpin/agent-evaluation-framework)
