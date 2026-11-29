@@ -8,12 +8,12 @@
 
 ## 技术博客与内容
 
-- **[技术博客：Lin-tech-notes](https://github.com/Lin-chpin/Lin-tech-notes)**
+- **[技术博客] **小红书**：`5383107178` · [访问主页](https://www.xiaohongshu.com/user/profile/62bb22a6000000001902b6f4)
   - Harness 实战：Agent 如何测试、诊断、回归和安全演进
   - 上下文工程：长对话、上下文压缩、信息组织与模型缓存
   - 提示词工程：Prompt 设计、验证与迭代
   - 大型 Android 项目的 AI Native 演进实战：RikkaHub Jude 的长期维护、功能踩坑与工程取舍
-- **小红书**：`5383107178` · [访问主页](https://www.xiaohongshu.com/user/profile/62bb22a6000000001902b6f4)
+
 
 ## 项目作品
 
